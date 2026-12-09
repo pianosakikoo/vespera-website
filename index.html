@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover Vespera — a captivating blend of floral, woody and citrus notes.">
+  <title>VESPERA | Your Scent, Your Signature</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Vespera home">VESPERA<span>®</span></a>
+    <nav>
+      <a href="#story">Our Story</a>
+      <a href="#fragrance">The Fragrance</a>
+      <a href="#film">The Film</a>
+      <a href="#offer">Special Offer</a>
+    </nav>
+    <a class="nav-cta" href="#offer">Shop now</a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">THE ART OF SCENT</p>
+        <h1>A scent that<br><em>stays with you.</em></h1>
+        <p class="hero-text">Meet Vespera — an elegant harmony of floral softness, warm woods and refreshing citrus.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#offer">Discover Vespera</a>
+          <a class="text-link" href="#film">Watch the film <span>↗</span></a>
+        </div>
+        <p class="hero-note">FLORAL · WOODY · CITRUS</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Elegant perfume-inspired still life">
+        <div class="sun-disc"></div>
+        <div class="bottle">
+          <div class="cap"></div><div class="neck"></div>
+          <div class="glass"><div class="liquid"></div><div class="bottle-label">VESPERA<small>EAU DE PARFUM</small></div></div>
+        </div>
+        <div class="decor decor-one"></div><div class="decor decor-two"></div>
+        <p class="art-caption">A MOMENT, MADE MEMORABLE.</p>
+      </div>
+    </section>
+
+    <section class="intro" id="story">
+      <p class="eyebrow">A LITTLE MORE YOU</p>
+      <h2>More than a fragrance.<br><em>A personal signature.</em></h2>
+      <p>Some moments deserve to linger. Vespera brings together bright citrus, delicate florals and a warm woody finish to create a fragrance for every day and every occasion.</p>
+    </section>
+
+    <section class="notes-section" id="fragrance">
+      <div class="section-heading">
+        <p class="eyebrow">THE FRAGRANCE</p>
+        <h2>Three notes. One <em>signature.</em></h2>
+      </div>
+      <div class="notes-grid">
+        <article class="note-card citrus"><span>01</span><h3>Citrus</h3><p>A fresh, uplifting opening.</p></article>
+        <article class="note-card floral"><span>02</span><h3>Floral</h3><p>A soft and graceful heart.</p></article>
+        <article class="note-card woody"><span>03</span><h3>Woody</h3><p>A warm, lasting impression.</p></article>
+      </div>
+    </section>
+
+    <section class="film-section" id="film">
+      <div class="film-heading">
+        <p class="eyebrow">THE VESPERA FILM</p>
+        <h2>See the feeling.<br><em>Experience the scent.</em></h2>
+        <p>Discover the world of Vespera in motion.</p>
+      </div>
+      <div class="video-frame">
+        <video controls playsinline preload="metadata" poster="assets/video-poster.jpg">
+          <source src="assets/vespera-video.mp4" type="video/mp4">
+          Your browser does not support HTML video. Please use a modern browser.
+        </video>
+        <div class="video-hint">Add your video as <strong>assets/vespera-video.mp4</strong></div>
+      </div>
+    </section>
+
+    <section class="offer-section" id="offer">
+      <div class="offer-copy">
+        <p class="eyebrow">A SPECIAL INVITATION</p>
+        <h2>Your signature scent.<br><em>Now within reach.</em></h2>
+        <p>Enjoy the Vespera experience at a special limited-time price.</p>
+      </div>
+      <div class="price-card">
+        <p class="sale-label">LIMITED-TIME OFFER</p>
+        <div class="discount">50% <span>OFF</span></div>
+        <p class="price">RM50</p>
+        <p class="tagline">Haruman Mewah, Harga Mesra!</p>
+        <a class="button button-light" href="https://wa.me/?text=Hi%2C%20I%27m%20interested%20in%20Vespera%20perfume." target="_blank" rel="noopener">Order via WhatsApp</a>
+        <small>Update this button with your business WhatsApp number before publishing.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="wordmark" href="#home">VESPERA<span>®</span></a>
+    <p>YOUR SCENT, YOUR SIGNATURE.</p>
+    <small>© <span id="year"></span> Vespera. All rights reserved.</small>
+  </footer>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
